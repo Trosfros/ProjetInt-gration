@@ -108,7 +108,7 @@ if ($isLoggedIn) {
   <link rel="stylesheet" href="public/css/main.css">
    <link rel="stylesheet" href="/public/css/snow.css">
   <?php
-  $availablePageStylesheets = ['home.css', 'dashboard.css', 'auth.css', 'errors.css', 'market.css', 'education.css', 'history.css', 'leaderboard.css', 'transfer.css', 'admin.css', 'audit.css', 'profile.css', 'about.css', 'privacy.css', 'notifications.css', 'support.css', 'settings.css'];
+  $availablePageStylesheets = ['home.css', 'dashboard.css', 'auth.css', 'errors.css', 'market.css', 'education.css', 'history.css', 'leaderboard.css', 'transfer.css', 'admin.css', 'audit.css', 'profile.css', 'about.css', 'features.css', 'privacy.css', 'notifications.css', 'support.css', 'settings.css'];
   foreach (($pageStylesheets ?? []) as $pageStylesheet):
     if (in_array($pageStylesheet, $availablePageStylesheets, true)):
       ?>
@@ -754,7 +754,7 @@ if ($isLoggedIn) {
       <nav class="nav-links">
         <a href="index.php#simulator">Simulateur Bourse</a>
         <a href="index.php?action=leaderboard">Classement</a>
-        <a href="index.php#features">Fonctionnalités</a>
+        <a href="index.php?action=features">Fonctionnalités</a>
         <a href="index.php?action=about">À propos</a>
       </nav>
     <?php endif; ?>

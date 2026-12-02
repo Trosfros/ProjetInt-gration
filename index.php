@@ -165,6 +165,9 @@ if ($action === 'logout') {
 } else if ($action === 'about') {
     require __DIR__ . '/src/Models/about.php';
     exit;
+} else if ($action === 'features') {
+    require __DIR__ . '/src/Models/features.php';
+    exit;
 } else if ($action === 'privacy') {
     require __DIR__ . '/src/Models/privacy.php';
     exit;
